@@ -21,3 +21,6 @@ content_for_cards = [
     :answer  => 8,
     :cardlist_id => 1},
 ]
+
+Deck.create(title: "Math", user_id: 1)
+Card.create!(content_for_cards)
